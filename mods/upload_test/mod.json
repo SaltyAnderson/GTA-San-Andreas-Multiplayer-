@@ -1,0 +1,6 @@
+{
+  "id": "upload_test",
+  "name": "Upload test",
+  "version": "1.0",
+  "files": ["test.txt"]
+}
