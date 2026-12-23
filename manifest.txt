@@ -1,4 +1,4 @@
-version=v139
-file=launcher/GTASA_CUSA26618_Menu.prx|3133952|73de2ab6b032d1bb62df96edec0b7171c16e6da30a6ab79f18ae22044af4f50a
+version=v142
+file=launcher/GTASA_CUSA26618_Menu.prx|3133840|812d2c0b86686543660785423622dda3fac471800b5169de1c5dffa55059a937
 file=mods/upload_test/mod.json|96|27cbcaf691b0d366ec7220f8b23084d861f00f4023215a34b1dbc1eaa80cb284
 file=mods/upload_test/test.txt|20|97ed132c329bfe7cb0484092daf261ad6f2429cf40b9fd2aa631924d8da00e59
